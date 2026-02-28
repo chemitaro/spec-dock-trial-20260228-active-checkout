@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "type": "epic",
+  "id": "epic-00005",
+  "title": "Imported Epic Five",
+  "slug": "imported-epic-five",
+  "created_at": "2026-02-28T13:33:20+09:00",
+  "updated_at": "2026-02-28T13:33:20+09:00",
+  "parent_id": "init-00004",
+  "initiative_id": "init-00004",
+  "epic_id": null,
+  "github": {
+    "issue_number": 5
+  }
+}
